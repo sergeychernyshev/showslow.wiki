@@ -3,6 +3,13 @@ Show Slow is an open source tool that helps monitor various website performance 
 ## DEMO
 [ShowSlow.com](http://www.ShowSlow.com) is a demonstration site that continuously measures the performance of a few reference web pages. It also allows for public metrics reporting.
 
+## Open Source project
+This project is managed here on GitHub
+
+* [Download packages](http://www.showslow.org/downloads/)
+* [Issue tracker](https://github.com/sergeychernyshev/showslow/issues)
+* [Source code](https://github.com/sergeychernyshev/showslow)
+
 ## ShowSlow Installation and configuration
 * [[Installation and configuration]] instructions
 * [[Advanced configuration options]]

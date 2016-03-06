@@ -1,0 +1,445 @@
+This page catalogs full list of metrics supported by Show Slow.
+
+Each section lists metrics reported by particular tool and various variables (e.g. URL parameter names).
+
+Most of this information is replicated in [https://github.com/sergeychernyshev/showslow/blob/master/global.php#L224 global.php] <code>$all_metrics</code> array and drives graphs and lists of metrics on details page.
+
+== Page Speed ==
+Google Page Speed can send data (from export menu) and can be embedded within the apps (e.g. har_to_pagespeed).
+
+Beacon documentation is available [http://code.google.com/p/page-speed/wiki/BeaconDocs on Page Speed's wiki].
+
+{| border="1" cellpadding="5" cellspacing="0"
+! [http://code.google.com/speed/page-speed/docs/rules_intro.html Metric name] !! [http://code.google.com/p/page-speed/wiki/BeaconDocs#Data_Encoded_in_the_Minimal_Beacon URL parameter name] !! Old name (used in previous versions) !! Page Speed SDK rule name || [https://code.google.com/p/page-speed/source/browse/lib#lib%2Ftrunk%2Fsrc%2Fpagespeed%2Frules Implementation file] (for reference)
+|-
+| Page size || w || || ||
+|-
+| Overall grade || o || || ||
+|-
+| Page load time || l || || ||
+|-
+| Total Requests || r || || ||
+|-
+| Transfer size of all resources || t || || ||
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#AvoidBadRequests Avoid bad requests]
+| pBadReqs
+| pAvoidBadRequests
+| AvoidBadRequests
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/avoid_bad_requests.cc avoid_bad_requests.cc]
+|-
+| Avoid a character set in the meta tag
+|
+|
+| AvoidCharsetInMetaTag
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/avoid_charset_in_meta_tag.cc avoid_charset_in_meta_tag.cc]
+|-
+| Reduce request serialization
+|
+|
+| AvoidExcessSerialization
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/avoid_excess_serialization.cc avoid_excess_serialization.cc]
+|-
+| Avoid long-running scripts
+|
+|
+| AvoidLongRunningScripts
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/avoid_long_running_scripts.cc avoid_long_running_scripts.cc]
+|-
+| Eliminate unnecessary reflows
+|
+|
+| EliminateUnnecessaryReflows
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/eliminate_unnecessary_reflows.cc eliminate_unnecessary_reflows.cc]
+|-
+| Inline previews of visible images
+|
+|
+| InlinePreviewsOfVisibleImages
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/inline_previews_of_visible_images.cc inline_previews_of_visible_images.cc]
+|-
+| Load visible images first
+|
+|
+| LoadVisibleImagesFirst
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/load_visible_images_first.cc load_visible_images_first.cc]
+|-
+| Improve server response time
+|
+|
+| ServerResponseTime
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/server_response_time.cc server_response_time.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/caching.html#LeverageBrowserCaching Leverage browser caching]
+| pBrowserCache
+| pLeverageBrowserCaching
+| LeverageBrowserCaching
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/leverage_browser_caching.cc leverage_browser_caching.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/caching.html#LeverageProxyCaching Leverage proxy caching]
+| pCacheValid
+| pProxyCache, pSpecifyACacheValidator
+| SpecifyACacheValidator
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/specify_a_cache_validator.cc specify_a_cache_validator.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/rendering.html#SpecifyCharsetEarly Specify a character set early]
+| pCharsetEarly
+| pSpecifyCharsetEarly
+| SpecifyCharsetEarly
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/specify_charset_early.cc specify_charset_early.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#CombineExternalCSS Combine external CSS]
+| pCombineCSS
+|
+| CombineExternalCSS
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/combine_external_resources.cc combine_external_resources.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#CombineExternalJS Combine external JavaScript]
+| pCombineJS
+|
+| CombineExternalJavaScript
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/combine_external_resources.cc combine_external_resources.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#AvoidCssImport Avoid CSS @import]
+| pCssImport
+|
+| AvoidCssImport
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/avoid_css_import.cc avoid_css_import.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/rendering.html#PutCSSInHead Put CSS in the document head]
+| pCssInHead
+| pPutCssInTheDocumentHead
+| PutCssInTheDocumentHead
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/put_css_in_the_document_head.cc put_css_in_the_document_head.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#PutStylesBeforeScripts Optimize the order of styles and scripts]
+| pCssJsOrder
+| pOptimizeTheOrderOfStylesAndScripts
+| OptimizeTheOrderOfStylesAndScripts
+| [https://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/optimize_the_order_of_styles_and_scripts.cc optimize_the_order_of_styles_and_scripts.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/rendering.html#UseEfficientCSSSelectors Use efficient CSS selectors]
+| pCssSelect
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#DeferLoadingJS Defer loading of JavaScript]
+| pDeferJS
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#duplicate_resources Serve resources from a consistent URL]
+| pDupeRsrc
+|
+| ServeResourcesFromAConsistentUrl
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#GzipCompression Enable compression]
+| pGzip
+|
+| EnableGzipCompression
+|-
+| [http://code.google.com/speed/page-speed/docs/rendering.html#SpecifyImageDimensions Specify image dimensions]
+| pImgDims
+| pSpecifyImageDimensions
+| SpecifyImageDimensions
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#MinimizeDNSLookups Minimize DNS lookups]
+| pMinDns
+|
+| MinimizeDnsLookups
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#MinifyCSS Minify CSS]
+| pMinifyCSS
+|
+| MinifyCss
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#MinifyHTML Minify HTML]
+| pMinifyHTML
+|
+| MinifyHTML
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#MinifyJS Minify JavaScript]
+| pMinifyJS
+|
+| MinifyJavaScript
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#AvoidRedirects Minimize redirects]
+| pMinRedirect
+|
+| MinimizeRedirects
+|-
+| [http://code.google.com/speed/page-speed/docs/request.html#MinimizeRequestSize Minimize request size]
+| pMinReqSize
+| pMinimizeRequestSize
+| MinimizeRequestSize
+|-
+| [http://code.google.com/speed/page-speed/docs/request.html#ServeFromCookielessDomain Serve static content from a cookieless domain]
+| pNoCookie
+| pServeStaticContentFromACookielessDomain
+| ServeStaticContentFromACookielessDomain
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#CompressImages Optimize images]
+| pOptImgs
+|
+| OptimizeImages
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#ParallelizeDownloads Parallelize downloads across hostnames]
+| pParallelDl
+| pParallelizeDownloadsAcrossHostnames
+| ParallelizeDownloadsAcrossHostnames
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#PreferAsyncResources Prefer asynchronous resources]
+| pPreferAsync
+|
+| PreferAsyncResources
+|-
+| [http://code.google.com/speed/page-speed/docs/caching.html#LeverageBrowserCaching Remove query strings from static resources]
+| pRemoveQuery
+| pRemoveQueryStringsFromStaticResources
+| RemoveQueryStringsFromStaticResources 
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#ScaleImages Serve scaled images]
+| pScaleImgs
+| pServeScaledImages
+| ServeScaledImages
+|-
+| [http://code.google.com/speed/page-speed/docs/rtt.html#SpriteImages Combine images using CSS sprites]
+| pSprite
+|
+| SpriteImages
+|-
+| [http://code.google.com/speed/page-speed/docs/payload.html#RemoveUnusedCSS Remove unused CSS]
+| pUnusedCSS
+|-
+| [http://code.google.com/speed/page-speed/docs/caching.html#LeverageBrowserCaching Specify a Vary: Accept-Encoding header]
+| pVaryAE
+| pSpecifyAVaryAcceptEncodingHeader
+| SpecifyAVaryAcceptEncodingHeader
+|-
+| [http://code.google.com/speed/page-speed/docs/mobile.html#DeferParsingJS Defer parsing of JavaScript]
+| pDeferParsingJavaScript
+|
+| DeferParsingJavaScript
+|-
+| Enable Keep-Alive
+| pEnableKeepAlive
+|
+| EnableKeepAlive
+|-
+| Inline Small CSS
+| pInlineCSS
+|
+| InlineSmallCss
+| [http://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/inline_small_resources.cc inline_small_resources.cc]
+|-
+| Inline Small JavaScript
+| pInlineJS
+|
+| InlineSmallJavaScript
+| [http://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/inline_small_resources.cc inline_small_resources.cc]
+|-
+| [http://code.google.com/speed/page-speed/docs/mobile.html#CacheLandingPageRedirects Make landing page redirects cacheable]
+| pMakeLandingPageRedirectsCacheable
+|
+| MakeLandingPageRedirectsCacheable
+| [http://code.google.com/p/page-speed/source/browse/lib/trunk/src/pagespeed/rules/make_landing_page_redirects_cacheable.cc make_landing_page_redirects_cacheable.cc]
+|-
+| [DEPRECATED] [http://code.google.com/speed/page-speed/docs/rtt.html#AvoidDocumentWrite Avoid document.write]
+| pDocWrite
+|
+| AvoidDocumentWrite
+|}
+
+== YSlow ==
+YSlow's beacon is documented [http://yslow.org/user-guide/#yslow_beacon here]
+
+Rules list can be seen in source code: [https://github.com/marcelduran/yslow/blob/master/src/common/rules.js rules.js]
+
+Overall grade is calculated based on a weight [http://yslow.org/ruleset-matrix/ matrix documented on YSlow site].
+
+Some (relatively old) info is also available [http://www.showslow.com/blog/yslow-20-and-showslow-02-with-updated-beacon/ on our blog here].
+
+ShowSlow uses "grades" type of beacon which sends beacons of intermediate size/detail.
+
+{| border="1" cellpadding="5" cellspacing="0"
+! Metric name !! Parameter name (JSON array key)
+|-
+| Overall rank || o
+|-
+| Page Size || w
+|-
+| Amount of requests with empty cache || r
+|-
+| Page Load time || lt
+|-
+| [http://developer.yahoo.com/performance/rules.html#num_http Make fewer HTTP requests] || ynumreq
+|-
+| [http://developer.yahoo.com/performance/rules.html#cdn Use a Content Delivery Network (CDN)] || ycdn
+|-
+| [http://developer.yahoo.com/performance/rules.html#expires Add Expires headers] || yexpires
+|-
+| [http://developer.yahoo.com/performance/rules.html#emptysrc Avoid Empty Image src] || yemptysrc
+|-
+| [http://developer.yahoo.com/performance/rules.html#gzip Compress components with gzip] || ycompress
+|-
+| [http://developer.yahoo.com/performance/rules.html#css_top Put CSS at top] || ycsstop
+|-
+| [http://developer.yahoo.com/performance/rules.html#js_bottom Put JavaScript at bottom] || yjsbottom
+|-
+| [http://developer.yahoo.com/performance/rules.html#css_expressions Avoid CSS expressions] || yexpressions
+|-
+| [http://developer.yahoo.com/performance/rules.html#external Make JavaScript and CSS external] || yexternal
+|-
+| [http://developer.yahoo.com/performance/rules.html#dns_lookups Reduce DNS lookups] || ydns
+|-
+| [http://developer.yahoo.com/performance/rules.html#minify Minify JavaScript and CSS] || yminify
+|-
+| [http://developer.yahoo.com/performance/rules.html#redirects Avoid URL redirects] || yredirects
+|-
+| [http://developer.yahoo.com/performance/rules.html#js_dupes Remove duplicate JavaScript and CSS] || ydupes
+|-
+| [http://developer.yahoo.com/performance/rules.html#etags Configure entity tags (ETags)] || yetags
+|-
+| [http://developer.yahoo.com/performance/rules.html#cacheajax Make AJAX cacheable] || yxhr
+|-
+| [http://developer.yahoo.com/performance/rules.html#ajax_get Use GET for AJAX requests] || yxhrmethod
+|-
+| [http://developer.yahoo.com/performance/rules.html#min_dom Reduce the number of DOM elements] || ymindom
+|-
+| [http://developer.yahoo.com/performance/rules.html#no404 Avoid HTTP 404 (Not Found) error] || yno404
+|-
+| [http://developer.yahoo.com/performance/rules.html#cookie_size Reduce cookie size] || ymincookie
+|-
+| [http://developer.yahoo.com/performance/rules.html#cookie_free Use cookie-free domains] || ycookiefree
+|-
+| [http://developer.yahoo.com/performance/rules.html#no_filters Avoid AlphaImageLoader filter] || ynofilter
+|-
+| [http://developer.yahoo.com/performance/rules.html#no_scale Do not scale images in HTML] || yimgnoscale
+|-
+| [http://developer.yahoo.com/performance/rules.html#favicon Make favicon small and cacheable] || yfavicon
+|}
+
+== WebPageTest ==
+
+Metrics are tracked for first and repeat views and are prefixed with 'f_' or 'r_'.
+
+{| border="1" cellpadding="5" cellspacing="0"
+! Name
+! Variable name (f_ / r_)
+|-
+| [https://sites.google.com/a/webpagetest.org/docs/using-webpagetest/metrics#TOC-Load-Time Load Time] || f_LoadTime
+|-
+| [https://sites.google.com/a/webpagetest.org/docs/using-webpagetest/metrics#TOC-First-Byte Time to first byte] || f_TTFB
+|-
+| [https://sites.google.com/a/webpagetest.org/docs/using-webpagetest/metrics#TOC-Start-Render Time to first render] || f_render
+|-
+| Above the fold time || f_aft
+|-
+| [https://sites.google.com/a/webpagetest.org/docs/using-webpagetest/metrics#TOC-DOM-Elements Number of DOM elements] || f_domElements
+|-
+| Number of connections || f_connections
+|-
+| colspan="2"|'''Document Complete'''
+|-
+| Load Time || f_docTime
+|-
+| Number of requests || f_requestsDoc
+|-
+| Bytes In || f_bytesInDoc
+|-
+| colspan="2"|'''Fully Loaded'''
+|-
+| Load Time || f_fullyLoaded
+|-
+| Number of requests || f_requests
+|-
+| Bytes In || f_bytesIn
+|-
+| colspan="2"|'''Rankings Scores'''
+|-
+| Persistent connections (keep-alive) || f_score_keep_alive
+|-
+| GZIP text || f_score_gzip
+|-
+| Total size of compressible text || f_gzip_total
+|-
+| Potential text compression savings || f_gzip_savings
+|-
+| Compress Images || f_score_compress
+|-
+| Total size of compressible images || f_image_total
+|-
+| Potential image compression savings || f_image_savings
+|-
+| Cache Static || f_score_cache
+|-
+| Combine CSS/JS || r_score_combine
+|-
+| Use a CDN || f_score_cdn
+|-
+| Minify JavaScript || f_score_minify
+|-
+| Total size of minifiable text || f_minify_total
+|-
+| Potential text minification savings || f_minify_savings
+|-
+| No cookies for static assets || f_score_cookies
+|-
+| No Etags || f_score_etags
+|}
+
+== dynaTrace AJAX Edition ==
+{| border="1" cellpadding="5" cellspacing="0"
+! Metric name !! Parameter name (in JSON array)
+|-
+| Time to first impression || timetoimpression
+|-
+| Time to onLoad || timetoonload
+|-
+| Time to full page load || timetofullload
+|-
+| Total time on network || timeonnetwork
+|-
+| Total time in JavaScript || timeinjs
+|-
+| Total time in rendering || timeinrendering
+|-
+| Number of requests || reqnumber
+|-
+| Number of XHR requests || xhrnumber
+|-
+| Total page size || pagesize
+|-
+| Total cachable size || cachablesize
+|-
+| Total non-cachable size || noncachablesize
+|-
+| Overall rank || rank
+|-
+| [https://community.dynatrace.com/community/display/PUB/Best+Practices+on+Browser+Caching Caching rank] || cache
+|-
+| [https://community.dynatrace.com/community/display/PUB/Best+Practices+on+Network+Requests+and+Roundtrips Network rank] || net
+|-
+| [https://community.dynatrace.com/community/display/PUB/Best+Practices+on+Server-Side+Performance+Optimization Server rank] || server
+|-
+| [https://community.dynatrace.com/community/display/PUB/Best+Practices+on+JavaScript+and+AJAX+Performance JavaScript rank] || js
+|}
+
+== DOM Monster ==
+[http://mir.aculo.us/dom-monster/ DOM Monster] is a bookmarklet developed by Thomas Fuchs and measures a few browser-centric metrics (vs. network-centric).
+
+{| border="1" cellpadding="5" cellspacing="0"
+! Metric name !! Post parameter name
+|-
+| Number of elements || elements
+|-
+| Number of DOM nodes || nodecount
+|-
+| Number of Text nodes || textnodes
+|-
+| Size of Text nodes || textnodessize
+|-
+| Content percentage || contentpercent
+|-
+| Average nesting depth || average
+|-
+| Serialized DOM size || domsize
+|-
+| DOM tree serialization time || bodycount
+|}

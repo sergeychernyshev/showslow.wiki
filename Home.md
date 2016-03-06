@@ -17,6 +17,7 @@ To get a list of URLs in the instance call ```http://www.example.com/showslow/mo
 
 ### Configuring Tools
 * [[Configuring YSlow]]
+* [[Configuring Page Speed Online API]]
 * [[Configuring WebPageTest]]
 * [[Configuring NetExport]]
 

@@ -1,0 +1,53 @@
+= Yahoo! YSlow Setup and Configuration =
+The following is serves as a guide and documentation for configuring Yahoo! YSlow.  It includes an example configuration which would enable automatic execution and submission to the [http://www.showslow.com/ http://www.ShowSlow.com/] server.  ''Be sure to enter your own ShowSlow server URL as appropriate''.
+
+== Requirements ==
+* YSlow exists as a [http://yslow.org/ extensions/addons for multiple browsers and node.js].
+
+== Firefox Plug-in Installation ==
+# Download and install [http://getfirebug.com/ Firebug].
+#* For additional information and detailed documentation please see the [http://getfirebug.com/wiki/index.php/Main_Page Firebug Wiki].
+# Download and install [https://addons.mozilla.org/en-US/firefox/addon/5369 YSlow].
+#* For additional information and detailed documentation please review the [http://developer.yahoo.com/yslow/help/index.html YSlow User Guide].
+
+== About:config Configuration ==
+:Modify the Mozilla Firefox [http://kb.mozillazine.org/About:config about:config] with appropriate URL attribute value as provided on the [http://www.ShowSlow.com/beacon/yslow/ /beacon/yslow/] page (or the YSlow beacon or [http://www.ShowSlow.com/configure.php /configure.php] of the desired private installation).  The following provides a detailed advisory and instructions to do so.
+
+=== PRIVACY WARNING ===
+<blockquote>
+'''''!WARNING! DO NOT ENABLE THESE VARIABLES IF YOU WISH TO MAINTAIN YOUR PERSONAL PRIVACY !WARNING!'''''
+<BR><BR>
+'''The following configuration options configure the browser transmit information via HTTP GET or POST to the specified server <u><font color=red>EVERY TIME YSlow IS RUN</font></u>.  This HTTP request includes the time, date, the <u><font color=red>EXACT AND COMPLETE URL</font></u> (including HTTP query strings), the IP address of the browser, the hostname and other potentially identifying and personal information such as browser, version, operating system, etc. (to learn more, please read and review this Mozilla [http://www.mozilla.org/projects/security/pki/psm/help_21/privacy_help.html#sec_maintain article] and the Apache [http://httpd.apache.org/docs/2.0/mod/mod_log_config.html#formats Custom LogFormat] documentation).'''
+<BR><BR>
+'''[[Installation_and_configuration|You can create and configure a private ShowSlow server to limit this risk and exposure.]]'''
+</blockquote>
+
+=== Example About:config (Manual) ===
+The following is an example configuration which would enable submission to the '''<u>public</u>''' ShowSlow server at [http://www.ShowSlow.com/ http://www.ShowSlow.com/].
+:: extensions.yslow.beaconUrl <nowiki>=</nowiki> '''<nowiki>http://www.ShowSlow.com/beacon/yslow/</nowiki>'''&nbsp;&nbsp;&nbsp;[http://kb.mozillazine.org/About:config#Adding.2C_modifying.2C_and_resetting_preferences type string]
+:: extensions.yslow.beaconInfo <nowiki>=</nowiki> '''grade'''&nbsp;&nbsp;&nbsp;[http://kb.mozillazine.org/About:config#Adding.2C_modifying.2C_and_resetting_preferences type string]
+:: extensions.yslow.optinBeacon <nowiki>=</nowiki> '''true'''&nbsp;&nbsp;&nbsp;[http://kb.mozillazine.org/About:config#Adding.2C_modifying.2C_and_resetting_preferences type boolean]
+
+= Enabling Automatic Data Collection =
+Instructions for enabling automatic data collection and submission (a "monitor zombie").  Some users may wish to configure private hosts to automatically collect and submit YSlow data to the configured ShowSlow server as specified in extensions.yslow.beaconUrl in the Mozilla Firefox [http://kb.mozillazine.org/About:config About:config].  The following includes a detailed advisory and instructions to do so.
+
+== CRITICAL PRIVACY WARNING ==
+<blockquote>
+'''''!WARNING! THESE OPTIONS EFFECTIVELY PUBLISH THE ENTIRE BROWSER HISTORY !WARNING!'''''
+<BR><BR>
+'''ENABLING THE FOLLOWING OPTIONS WILL CAUSE THE CONFIGURED BROWER TO <u><font color=red>AUTOMATICALLY EXECUTE</font></u> A YSlow TEST AND <u><font color=red>SUBMIT</font></u> THE RESULTS TO THE CONFIGURED HOST <u><font color=red>FOR EVERY PAGE VIEWED</font></u> ([[#PRIVACY WARNING|SEE ABOVE]]).'''
+<!-- NEED TO VERIFY SSL SUPPORT BEFORE UNCOMMENTING THIS!
+<BR><BR>
+'''???VERIFY??? YSlow supports [http://en.wikipedia.org/wiki/Transport_Layer_Security SSL] enabled beacon URLS, please configure the private server appropriately.'''
+-->
+</blockquote>
+
+== Example About:config (Automatic) ==
+The following is an example configuration which would enable automatic execution and submission to the '''<u>dev.example.com</u>''' YSlow server.
+:: extensions.yslow.beaconUrl <nowiki>=</nowiki> '''<nowiki>http://dev.example.com</nowiki>'''&nbsp;&nbsp;&nbsp;[http://kb.mozillazine.org/About:config#Adding.2C_modifying.2C_and_resetting_preferences type string]
+:: extensions.yslow.beaconInfo <nowiki>=</nowiki> '''grade'''&nbsp;&nbsp;&nbsp;[http://kb.mozillazine.org/About:config#Adding.2C_modifying.2C_and_resetting_preferences type string]
+:: extensions.yslow.optinBeacon <nowiki>=</nowiki> '''true'''&nbsp;&nbsp;&nbsp;[http://kb.mozillazine.org/About:config#Adding.2C_modifying.2C_and_resetting_preferences type boolean]
+:: extensions.yslow.autorun <nowiki>=</nowiki> '''true'''&nbsp;&nbsp;&nbsp;[http://kb.mozillazine.org/About:config#Adding.2C_modifying.2C_and_resetting_preferences type boolean]
+
+= YSlow docs =
+* [http://developer.yahoo.com/yslow/help/beacons.html#yslow_beacon YSlow beacon documentation]

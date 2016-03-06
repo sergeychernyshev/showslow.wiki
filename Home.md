@@ -6,7 +6,7 @@ Show Slow is an open source tool that helps monitor various website performance 
 ## Open Source project
 This project is managed here on GitHub
 
-* [Download packages](http://www.showslow.org/downloads/)
+* [Download release packages](https://github.com/sergeychernyshev/showslow/releases)
 * [Issue tracker](https://github.com/sergeychernyshev/showslow/issues)
 * [Source code](https://github.com/sergeychernyshev/showslow)
 

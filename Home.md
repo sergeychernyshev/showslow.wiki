@@ -17,11 +17,8 @@ To get a list of URLs in the instance call ```http://www.example.com/showslow/mo
 
 ### Configuring Tools
 * [[Configuring YSlow]]
-* [[Configuring Page Speed]]
-* [[Configuring Page Speed Online API]]
 * [[Configuring WebPageTest]]
 * [[Configuring NetExport]]
-* [[Configuring dynaTrace AJAX Edition]]
 
 ## Community
 You can ask questions and discuss ShowSlow in our group http://groups.google.com/group/showslow and if you have an issue, just open a ticket https://github.com/sergeychernyshev/showslow/issues

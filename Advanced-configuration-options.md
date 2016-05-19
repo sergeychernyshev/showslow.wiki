@@ -1,6 +1,6 @@
 Configuration **settings below are optional** and defaults in the system are reasonable.
 
-[Installation and configuration](Basic configuration) is enough to get started, but if you want to tweak your instance to your liking, we try to make things quite flexible - go ahead and get crazy with switches ;)
+[Installation and configuration](../Installation-and-configuration) is enough to get started, but if you want to tweak your instance to your liking, we try to make things quite flexible - go ahead and get crazy with switches ;)
 
 ## Running WebPageTest tests
 Starting from version 0.6, you can now run tests using WebPageTest directly from details page.

@@ -1,4 +1,4 @@
-Show Slow is an open source tool that helps monitor various website performance [[metrics]] over time. It captures the results of [YSlow](http://yslow.org/) and [WebPageTest](http://www.webpagetest.org/) rankings and graphs them, to help you understand how various changes to your site affect its performance.
+Show Slow is an open source tool that helps monitor various website performance [[metrics]] over time. It captures the results of [YSlow](http://yslow.org/) rankings and graphs them, to help you understand how various changes to your site affect its performance.
 
 ## DEMO
 [ShowSlow.com](http://www.ShowSlow.com) is a demonstration site that continuously measures the performance of a few reference web pages. It also allows for public metrics reporting.

@@ -31,12 +31,11 @@ To get a list of URLs in the instance call ```http://www.example.com/showslow/mo
 * [[Configuring NetExport]]
 
 ## Community
-You can ask questions and discuss ShowSlow in our group http://groups.google.com/group/showslow and if you have an issue, just open a ticket https://github.com/sergeychernyshev/showslow/issues
+You can ask questions and open a tickets in our issue tracker https://github.com/sergeychernyshev/showslow/issues
 
 ### Contributing
 You can contribute by:
-* installing Show Slow and [sharing your experience or problems](http://groups.google.com/group/showslow)
-* submitting [bugs and feature requests](https://github.com/sergeychernyshev/showslow/issues)
+* installing Show Slow and [submitting issues](https://github.com/sergeychernyshev/showslow/issues)
 * adding features or fixing [bugs](https://github.com/sergeychernyshev/showslow/issues) and [[Submitting code|sending pull requests]]
 * by writing a good article in your blog about your experience using Show Slow or some particular problem it helped you solve
 * designers can contribute good design

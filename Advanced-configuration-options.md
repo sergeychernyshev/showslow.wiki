@@ -21,7 +21,7 @@ $keepPrivatePageTests = true;
 ```
 
 ### API key
-You must set an API key (```$webPageTestKey```). For the public instance of WebPageTest, you have to [request it from Patrick Meenan](http://www.webperformancecentral.com/wiki/WebPagetest/Automating_Pagetest#Parameters).
+You must set an API key (```$webPageTestKey```). For the public instance of WebPageTest, you can [get one here](https://www.webpagetest.org/getkey.php) (sponsored by Akamai).
 
 If your private instance does not require a key, then just set it to some non-null value.
 

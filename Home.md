@@ -1,4 +1,15 @@
-Show Slow is an open source tool that helps monitor various website performance [[metrics]] over time. It captures the results of [YSlow](http://yslow.org/) rankings and similar performance metrics from [other tools](#configuring-tools) like [WebPageTest](https://www.webpagetest.org/) and graphs them, to help you understand how various changes to your site affect its performance.
+Show Slow was an open source tool that helped monitor various website performance [[metrics]] over time.
+
+!!! **This project is obsolete and is no longer maintained** !!!
+
+For tracking of synthetic metrics we suggest checking out https://github.com/sitespeedio which is actively developed and maintained.
+
+However if your goal is to track metrics, we suggest using Real User Measurement (RUM) tools instead, check out https://github.com/akamai/boomerang library which power most if not all commercial tools like that.
+
+
+***
+
+ShowSlow captures the results of [YSlow](http://yslow.org/) rankings and similar performance metrics from [other tools](#configuring-tools) like [WebPageTest](https://www.webpagetest.org/) and graphs them, to help you understand how various changes to your site affect its performance.
 
 ## DEMO
 **>>> Demo site is discontinued as of June 1, 2017 - please install your own instance <<<**

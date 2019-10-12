@@ -10,8 +10,8 @@ Aunque disfruta de un jugueteo, el **Cocker** puede recibir ejercicio adecuado c
 
 
 ## **Salud**
-Principales preocupaciones: catarata, glaucoma
+_**Principales preocupaciones:**_ catarata, glaucoma
 _**Preocupaciones menores:**_ ectropión, luxación rotuliana, [entropion](https://www.mrperros.com/parpado-anormal-en-perros-entropion/), alergias, seborrea, otitis externa, enfermedad hepática, deficiencia de fosfofructoquinasa, [cálculos urinarios](https://www.mrperros.com/disfuncion-de-la-vejiga-urinaria-en-perros), ojo de cereza, cardiomiopatía, hipotiroidismo
-**_Visto ocasionalmente:_** torsión gástrica, [displasia de codo](https://www.mrperros.com/displasia-de-codo-en-perros/), epilepsia
+_**Visto ocasionalmente:**_ torsión gástrica, [displasia de codo](https://www.mrperros.com/displasia-de-codo-en-perros/), epilepsia
 _**Pruebas sugeridas:**_ ojo, (rodilla), cadera, (tiroides), ADN para la deficiencia de fosfofructoquinasa
-**_Vida útil:_** 12-15 años.
+_**Vida útil:**_ 12-15 años.
